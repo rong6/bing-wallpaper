@@ -1,4 +1,5 @@
 const images = [
+        { src: './images/2026-12-01.jpg', name: '帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)' },
         { src: './images/2026-11-30.jpg', name: '奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)' },
         { src: './images/2026-11-29.jpg', name: '俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)' },
         { src: './images/2026-11-28.jpg', name: '捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)' },
