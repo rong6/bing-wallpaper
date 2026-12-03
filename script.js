@@ -1,4 +1,5 @@
 const images = [
+        { src: './images/2026-12-03.jpg', name: '雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)' },
         { src: './images/2026-12-02.jpg', name: '拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)' },
         { src: './images/2026-12-01.jpg', name: '帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)' },
         { src: './images/2026-11-30.jpg', name: '奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)' },
