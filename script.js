@@ -1,4 +1,5 @@
 const images = [
+        { src: './images/2026-12-05.jpg', name: '鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)' },
         { src: './images/2026-12-04.jpg', name: '雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)' },
         { src: './images/2026-12-03.jpg', name: '雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)' },
         { src: './images/2026-12-02.jpg', name: '拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)' },
