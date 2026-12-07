@@ -1,4 +1,5 @@
 const images = [
+        { src: './images/2026-12-07.jpg', name: '喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)' },
         { src: './images/2026-12-06.jpg', name: '俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)' },
         { src: './images/2026-12-05.jpg', name: '鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)' },
         { src: './images/2026-12-04.jpg', name: '雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)' },
