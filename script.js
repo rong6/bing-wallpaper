@@ -1,4 +1,5 @@
 const images = [
+        { src: './images/2026-12-09.jpg', name: '阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)' },
         { src: './images/2026-12-08.jpg', name: '北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)' },
         { src: './images/2026-12-07.jpg', name: '喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)' },
         { src: './images/2026-12-06.jpg', name: '俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)' },
