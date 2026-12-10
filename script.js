@@ -1,4 +1,5 @@
 const images = [
+        { src: './images/2026-12-10.jpg', name: '黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)' },
         { src: './images/2026-12-09.jpg', name: '阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)' },
         { src: './images/2026-12-08.jpg', name: '北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)' },
         { src: './images/2026-12-07.jpg', name: '喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)' },
