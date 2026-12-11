@@ -1,4 +1,5 @@
 const images = [
+        { src: './images/2026-12-11.jpg', name: '喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)' },
         { src: './images/2026-12-10.jpg', name: '黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)' },
         { src: './images/2026-12-09.jpg', name: '阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)' },
         { src: './images/2026-12-08.jpg', name: '北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)' },
