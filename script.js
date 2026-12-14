@@ -1,4 +1,5 @@
 const images = [
+        { src: './images/2026-12-14.jpg', name: '暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)' },
         { src: './images/2026-12-13.jpg', name: '夕阳下的冰岛马 (© Jude Limage/Getty Images)' },
         { src: './images/2026-12-12.jpg', name: '一品红植株 (© egiadone/Getty Images)' },
         { src: './images/2026-12-11.jpg', name: '喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)' },
