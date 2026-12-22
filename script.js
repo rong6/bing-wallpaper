@@ -1,4 +1,5 @@
 const images = [
+        { src: './images/2026-12-22.jpg', name: '七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)' },
         { src: './images/2026-12-21.jpg', name: '梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)' },
         { src: './images/2026-12-20.jpg', name: '哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)' },
         { src: './images/2026-12-19.jpg', name: '两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)' },
