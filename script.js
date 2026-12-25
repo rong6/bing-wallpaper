@@ -1,4 +1,5 @@
 const images = [
+        { src: './images/2026-12-25.jpg', name: '冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)' },
         { src: './images/2026-12-24.jpg', name: '圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)' },
         { src: './images/2026-12-23.jpg', name: '穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)' },
         { src: './images/2026-12-22.jpg', name: '七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)' },
