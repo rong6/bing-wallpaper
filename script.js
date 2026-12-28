@@ -1,4 +1,5 @@
 const images = [
+        { src: './images/2026-12-28.jpg', name: '萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)' },
         { src: './images/2026-12-27.jpg', name: '北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)' },
         { src: './images/2026-12-26.jpg', name: '峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)' },
         { src: './images/2026-12-25.jpg', name: '冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)' },
