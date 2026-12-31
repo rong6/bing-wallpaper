@@ -1,4 +1,5 @@
 const images = [
+        { src: './images/2026-12-31.jpg', name: '跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)' },
         { src: './images/2026-12-30.jpg', name: '卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)' },
         { src: './images/2026-12-29.jpg', name: '巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)' },
         { src: './images/2026-12-28.jpg', name: '萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)' },
