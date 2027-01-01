@@ -1,4 +1,5 @@
 const images = [
+        { src: './images/2027-01-01.jpg', name: '在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)' },
         { src: './images/2026-12-31.jpg', name: '跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)' },
         { src: './images/2026-12-30.jpg', name: '卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)' },
         { src: './images/2026-12-29.jpg', name: '巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)' },
